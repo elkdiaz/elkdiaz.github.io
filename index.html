@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elkin Diaz</title>
+<meta name="description" content="Elkin Diaz, Technical Program Manager in Brisbane. Plans and controls for multi-stream technology programs, delivered under government audit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a delivery report a hiring manager can audit in two minutes
+   IDEA a program audit report on one person: findings first, evidence behind each one
+   PICTURE before and after rows for the measured results, with the US$1M cut on a yellow slab
+   COLOUR white ground, ink #101418, one warm yellow #ffd84a slab, slate support; night #101418
+   TYPE Manrope 800 for titles and figures, Manrope 400/500 for text
+   LAYOUT laptop: name and pitch over a two-part band (yellow figure, results rows); phone: stacked, slab first */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#4a5562,#a9b3bf);--line:light-dark(#dde2e8,#2a323c);--panel:light-dark(#f4f6f8,#171d24);--yel:#ffd84a;--yink:#101418;--acc:light-dark(#101418,#ffd84a);--slate:light-dark(#8a96a3,#5d6976)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+nav .me{font-weight:800;font-size:17px;margin-right:auto;text-decoration:none}
+nav a.l{text-decoration:none;color:var(--soft);font-weight:500;font-size:15px;padding:8px 0}
+nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+h1{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.03em;margin:0 0 18px;font-weight:800}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;font-weight:800;text-wrap:balance}
+h3{font-size:21px;line-height:1.25;margin:0 0 8px;font-weight:800}
+p{margin:0 0 14px;max-width:68ch}
+.lede{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:44ch}
+.lede b{color:var(--ink);font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:10px;border-left:3px solid var(--ink);padding-left:20px}
+.facts li{font-size:16px}
+.facts b{display:block;font-size:13px;color:var(--soft);font-weight:500}
+.proof{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:clamp(28px,4vw,48px)}
+.slab{background:var(--yel);color:var(--yink);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.slab .big{font-size:clamp(56px,8vw,104px);font-weight:800;line-height:.95;letter-spacing:-.04em}
+.slab p{margin:0;font-size:16px;max-width:32ch}
+.slab .sub{font-size:14px;font-weight:500}
+.rows{padding:clamp(20px,3vw,36px);display:grid;gap:26px;align-content:center}
+.rows h3{font-size:17px;margin:0 0 2px}
+.row .meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--soft)}
+.row .meta strong{color:var(--ink);white-space:nowrap}
+.track{position:relative;height:22px;margin-top:8px}
+.track::before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:var(--line)}
+.seg{position:absolute;top:8px;height:6px;background:var(--acc);border-radius:3px}
+.dot{position:absolute;top:3px;width:16px;height:16px;border-radius:50%;margin-left:-8px}
+.dot.b{background:var(--bg);border:3px solid var(--slate)}
+.dot.a{background:var(--yel);border:3px solid var(--ink)}
+.key{display:flex;gap:18px;font-size:13px;color:var(--soft);flex-wrap:wrap}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.key .kb::before{border:2px solid var(--slate)}
+.key .ka::before{background:var(--yel);border:2px solid var(--ink)}
+.tint{background:var(--panel);border-block:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:28px}
+.head p{color:var(--soft)}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.case{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+.case .fig2{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1;margin-bottom:12px}
+.case .tag{font-size:13px;color:var(--soft);margin-bottom:14px}
+.case dl{margin:0;display:grid;gap:10px}
+.case dt{font-size:13px;font-weight:700}
+.case dd{margin:0;font-size:15.5px;color:var(--soft)}
+.case.hl .fig2 span{background:var(--yel);color:var(--yink);padding:0 6px;border-radius:3px}
+.gantt{display:grid;gap:6px}
+.gr{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px;align-items:center}
+.gr .who{font-size:15px;line-height:1.3}
+.gr .who small{display:block;color:var(--soft);font-size:13px}
+.gbar{position:relative;height:28px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100%/15.5))}
+.gbar i{position:absolute;top:5px;height:18px;border-radius:3px;background:var(--slate)}
+.gbar i.o{background:var(--ink)}
+.gbar i.s{background:var(--yel);outline:1.5px solid var(--ink)}
+.gbar i.st{background:transparent;border:1.5px dashed var(--slate)}
+.years{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px;font-size:13px;color:var(--soft);margin-top:6px}
+.years div{display:flex;justify-content:space-between}
+.code{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.flow{display:grid;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.flow div{padding:16px 20px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px}
+.flow div:last-child{border-bottom:0;background:var(--yel);color:var(--yink)}
+.flow b{font-weight:800}
+.flow em{font-style:normal;font-size:14px;color:var(--soft);display:block}
+.flow div:last-child em{color:#3a3320}
+.repo{margin-top:18px;display:grid;gap:10px}
+.repo a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px;padding:10px 18px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:700;background:var(--bg)}
+.repo a span{font-weight:400;color:var(--soft);font-size:14px}
+.repo a:hover{border-color:var(--ink)}
+.note{font-size:13px;color:var(--soft)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.skills h3{font-size:17px;border-top:2px solid var(--ink);padding-top:12px}
+.skills p{font-size:15.5px;color:var(--soft)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.how h3{font-size:18px}
+.how p{color:var(--soft);font-size:15.5px}
+footer{background:var(--ink);color:var(--bg)}
+footer h2{color:var(--bg)}
+footer .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+footer p{color:color-mix(in srgb,var(--bg) 75%,var(--ink))}
+footer .btn{border-color:var(--bg)}
+footer .btn.solid{background:var(--yel);color:var(--yink);border-color:var(--yel)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:16px}
+footer .fine{margin-top:40px;font-size:13px;opacity:.7}
+@media(max-width:900px){.proof{grid-template-columns:minmax(0,1fr)}.skills,.how{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:720px){.hero,.head,.code,footer .grid{grid-template-columns:minmax(0,1fr)}.cases{grid-template-columns:minmax(0,1fr)}.gr,.years{grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px}.gr .who{font-size:14px}}
+@media(max-width:600px){nav a.l{display:none}.skills,.how{grid-template-columns:minmax(0,1fr)}.gr,.years{grid-template-columns:minmax(0,1fr)}.years div:first-child{display:none}.gr{gap:4px}}
+@media(prefers-reduced-motion:no-preference){.seg{transition:width .9s ease .2s}.pre .seg{width:0!important}}
+</style>
+</head>
+<body class="pre">
+
+<nav><div class="wrap">
+  <a class="me" href="#top">Elkin Diaz</a>
+  <a class="l" href="#work">Work</a>
+  <a class="l" href="#build">What I build</a>
+  <a class="l" href="#career">Career</a>
+  <a class="l" href="#contact">Contact</a>
+</div></nav>
+
+<header class="band" id="top"><div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Elkin Diaz</h1>
+      <p class="lede"><b>Technical Program Manager in Brisbane.</b> I build the plans and controls that let multi-stream technology programs deliver, and I have done it under government audit.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work">See the evidence</a>
+        <a class="btn" href="https://www.linkedin.com/in/elkin-diaz-bris/">LinkedIn</a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><b>Most recent</b>Senior Technical Program Manager, Oracle, Project Texas (2021 to 2026)</li>
+      <li><b>Scope</b>Up to four concurrent projects across Australia, the US and the UK, teams of up to 25</li>
+      <li><b>Work rights</b>Australian citizen, eligible for security clearance</li>
+      <li><b>Open to</b>Permanent or contract roles, available now</li>
+    </ul>
+  </div>
+
+  <div class="proof" aria-label="Measured results">
+    <div class="slab">
+      <div>
+        <div class="big">US$1M</div>
+        <p><b>cut from an annual software budget of US$2.5M.</b> I tested every licence request with the project leaders, added licences only as staff were hired and stopped renewing apps nobody used.</p>
+      </div>
+      <p class="sub">This work led to my promotion to Senior Technical Program Manager in 2024.</p>
+    </div>
+    <div class="rows" id="rows"></div>
+  </div>
+</div></header>
+
+<section class="band tint" id="work"><div class="wrap">
+  <div class="head">
+    <h2>Selected work, with the numbers behind it</h2>
+    <p>Each case is the problem I was handed, what I did about it and what changed. Figures are from my own records; where something was not measured, I say so.</p>
+  </div>
+  <div class="cases" id="cases"></div>
+</div></section>
+
+<section class="band" id="build"><div class="wrap">
+  <div class="code">
+    <div>
+      <h2>I build tools when the process is the problem</h2>
+      <p>Weekly status reporting for 16 project leaders was being done by hand. Nobody asked for automation, only for a working report. I built a pipeline that turns Jira data into executive PDF reports, using Python, Git and AI-assisted coding, so the reporting would hold up as the program grew.</p>
+      <p>It saves about 4 hours of manual work every week, reaches around 150 stakeholders and was still in use when I left. Project leads keep the review and sign-off, so the accountability stays with people.</p>
+      <div class="repo">
+        <a href="https://github.com/elkdiaz">My work on GitHub <span>github.com/elkdiaz</span></a>
+      </div>
+    </div>
+    <div class="flow" aria-label="How the reporting pipeline works">
+      <div><b>1</b><span>Jira export<em>Status, risks and milestones from every project</em></span></div>
+      <div><b>2</b><span>Python scripts<em>Clean, group and summarise by project leader</em></span></div>
+      <div><b>3</b><span>AI drafting<em>Plain-language summary of what moved and what is blocked</em></span></div>
+      <div><b>4</b><span>Lead review<em>Each project lead checks and approves their section</em></span></div>
+      <div><b>5</b><span>PDF to SharePoint<em>Archived weekly, sent to about 150 stakeholders</em></span></div>
+      <div><b>=</b><span>About 4 hours saved every week<em>Built on my own initiative in 2026</em></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band tint"><div class="wrap">
+  <h2>How I work</h2>
+  <div class="how" style="margin-top:22px">
+    <div><h3>Understand it before I change it</h3><p>When I took over the stalled Akamai migration I did not know the vendor, the technology or how the client used it. I learned all three first, then rebuilt the plan.</p></div>
+    <div><h3>Ask what the number is for</h3><p>Budgets, licences and requests all get tested against the actual need and the client statement of work. That is where the US$1M came from.</p></div>
+    <div><h3>Keep people calm and informed</h3><p>I coordinated security analysts, SRE, DevOps, architects and operations across time zones without line authority. Problems go to management as soon as I find them, with options.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="career"><div class="wrap">
+  <div class="head">
+    <h2>From systems analysis to program delivery</h2>
+    <p>I started in banking and software analysis in Colombia, moved to Australia, finished a QUT Master of IT and moved into delivery. That is why I plan from the systems and data up.</p>
+  </div>
+  <div class="gantt" id="gantt"></div>
+  <div class="years"><div></div><div><span>2011</span><span>2016</span><span>2021</span><span>2026</span></div></div>
+</div></section>
+
+<section class="band tint"><div class="wrap">
+  <h2>Skills I can back with examples</h2>
+  <div class="skills" style="margin-top:22px">
+    <div><h3>Delivery and governance</h3><p>Multi-project delivery, change control, RAID, dependency management, sprint planning, hybrid delivery, funding submissions, budget control, transition to BAU.</p></div>
+    <div><h3>Technical</h3><p>Jira and Confluence administration, data migration, SSO and Exalate integrations, Oracle Cloud Infrastructure programs, SQL and PostgreSQL, ETL testing, data centre racking and cabling.</p></div>
+    <div><h3>Automation and AI</h3><p>Python, Git, Power Automate, OpenAI Codex, Claude and Microsoft Copilot. Anthropic AI Fluency course completed in 2026.</p></div>
+  </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+  <div class="grid">
+    <div>
+      <h2>Running a complex program in Brisbane?</h2>
+      <p>I am looking for my next planning and delivery role in technology, government, defence, cyber or construction. Permanent or contract.</p>
+      <div class="cta">
+        <a class="btn solid" href="mailto:info@elkindiaz.com.au">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/elkin-diaz-bris/">LinkedIn</a>
+        <a class="btn" href="https://github.com/elkdiaz">GitHub</a>
+      </div>
+    </div>
+    <ul>
+      <li>info@elkindiaz.com.au</li>
+      <li>West End, Brisbane QLD</li>
+      <li>English and Spanish</li>
+      <li>CV available on request</li>
+    </ul>
+  </div>
+  <p class="fine">© 2026 Elkin Diaz</p>
+</div></footer>
+
+<script>
+{
+  const results=[
+    {t:'Annual software budget',b:2.5,a:1.5,fb:'US$2.5M',fa:'US$1.5M',d:'40% lower'},
+    {t:'Test device delivery time',b:90,a:7,fb:'about 3 months',fa:'within a week',d:'from months to days'},
+    {t:'Project for the Web users',b:5,a:35,fb:'5 users',fa:'35 users',d:'about US$20K a year saved'},
+    {t:'Jira platform onboarding',b:0,a:250,fb:'new instance',fa:'250+ users in 3 weeks',d:'1,500+ tickets, zero lost'}
+  ];
+  const rows=document.getElementById('rows');
+  rows.innerHTML=results.map(r=>{
+    const m=Math.max(r.a,r.b);
+    const pb=r.b/m*100, pa=r.a/m*100;
+    const lo=Math.min(pb,pa), w=Math.abs(pa-pb);
+    return `<div class="row"><h3>${r.t}</h3>
+      <div class="meta"><span>${r.fb} to <strong>${r.fa}</strong></span><span>${r.d}</span></div>
+      <div class="track" aria-hidden="true"><div class="seg" style="left:${lo}%;width:${w}%"></div>
+      <div class="dot b" style="left:${pb}%"></div><div class="dot a" style="left:${pa}%"></div></div></div>`;
+  }).join('')+`<div class="key"><span class="kb">Before</span><span class="ka">After</span></div>`;
+
+  const cases=[
+    {f:'<span>US$1M</span> saved',t:'Annual software budget, Oracle, 2024',p:'Project leaders asked for licences for staff they had not hired yet, and some apps were renewed but unused.',d:'Met every leader, tested each request, agreed to add licences as people joined and stopped renewing unused apps.',r:'Budget cut from US$2.5M to US$1.5M. I then ran the program funding submission for two cycles.',hl:1},
+    {f:'8 months stalled',t:'Akamai CDN migration, Oracle, 2025',p:'A move from a proprietary edge solution to Akamai had been stuck for 8 months, and the client wanted a slow, staged rollout.',d:'Studied the vendor, the technology and the client usage, then rebuilt governance with milestones, acceptance criteria, dependency tracking and weekly ceremonies.',r:'Within 6 months the client was starting staged implementation. I left as it began, so cutover was not on my watch.'},
+    {f:'360 requests',t:'INTAKE change control, Oracle, 2022 to 2026',p:'Client and internal requests arrived with no single way to decide what was in scope or billable.',d:'Helped design INTAKE in 2022 and owned it from 2025: triage against the statement of work, a 24-hour response SLA, weekly sprint planning with project leads.',r:'10% of requests rejected as out of scope. New features went to management for approval before being added to client billing.'},
+    {f:'3 months to 1 week',t:'Test device sourcing, Oracle, 2023',p:'Testers needed specific iPhone and Android models and years, many no longer sold in stores.',d:'Built a sourcing approach around a one-week target, tracked delivery times and negotiated same-OS alternatives with requesters when a model was gone.',r:'Delivery moved from about 3 months to within a week of request.'},
+    {f:'3 countries',t:'Supply chain and Workplace Upgrade, Oracle, 2022 and 2025',p:'Sites in Australia, the US and the UK needed identical hardware under strict security rules, then office upgrades.',d:'Built the supply chain from scratch, saw COVID shortages coming and ordered early with 10 months of storage. Later ran a US$250K office upgrade with JLL.',r:'All three sites delivered. The US landed late on fibre works and the UK over budget on compliance; I escalated both and closed them out.'},
+    {f:'AU$10M program',t:'Transport SCADA, Indra at Transurban, 2020 to 2021',p:'A SCADA infrastructure program needed someone on site between Indra engineers and the client.',d:'Ran UAT, supported SAT, tracked defects in Jira, delivered training, and racked and cabled the on-site data centre across three redundant racks.',r:'Network installation reworked to the client standard and handed to network engineering for configuration.'}
+  ];
+  document.getElementById('cases').innerHTML=cases.map(c=>`<article class="case${c.hl?' hl':''}">
+    <div class="fig2">${c.f}</div><div class="tag">${c.t}</div>
+    <dl><div><dt>Problem</dt><dd>${c.p}</dd></div><div><dt>What I did</dt><dd>${c.d}</dd></div><div><dt>Result</dt><dd>${c.r}</dd></div></dl></article>`).join('');
+
+  const S=2011.5,E=2026.95,span=E-S;
+  const roles=[
+    {w:'Reporting Analyst',o:'Comultrasan, Colombia',s:2011.8,e:2013.2},
+    {w:'Systems Analyst',o:'Comultrasan, Colombia',s:2013.2,e:2015.2},
+    {w:'English studies',o:'Moved to Australia',s:2015.2,e:2016.45,c:'st'},
+    {w:'Business Analyst',o:'Science & Technology, Colombia',s:2016.45,e:2018},
+    {w:'Master of IT (BPM)',o:'QUT, Brisbane',s:2018.1,e:2019.9,c:'st'},
+    {w:'Technical Business Analyst',o:'Indra at Transurban',s:2020.5,e:2021.55},
+    {w:'IT Program Coordinator',o:'Oracle, Project Texas',s:2021.7,e:2024.65,c:'o'},
+    {w:'Senior Technical Program Manager',o:'Oracle, promoted Sep 2024',s:2024.7,e:2026.4,c:'s'}
+  ];
+  document.getElementById('gantt').innerHTML=roles.map(r=>`<div class="gr"><div class="who">${r.w}<small>${r.o}</small></div>
+    <div class="gbar" aria-hidden="true"><i class="${r.c||''}" style="left:${(r.s-S)/span*100}%;width:${(r.e-r.s)/span*100}%"></i></div></div>`).join('');
+
+  requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.remove('pre')));
+}
+</script>
+</body>
+</html>
